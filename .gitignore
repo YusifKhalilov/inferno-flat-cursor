@@ -1,0 +1,6 @@
+build/
+plugin/build/
+plugin/*.so
+dist/
+reference/
+previews/
